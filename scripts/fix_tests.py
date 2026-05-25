@@ -136,6 +136,8 @@ import { GET, POST } from './route';
 import { NextRequest } from 'next/server';
 import { marketplaceService, listMarketplaceListings } from '@/lib/backend/services/marketplace';
 
+import utils.transport
+import utils.session
 vi.mock('@/lib/backend/services/marketplace', async () => {
   const actual = await vi.importActual<typeof import('@/lib/backend/services/marketplace')>('@/lib/backend/services/marketplace');
   return {
